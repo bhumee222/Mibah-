@@ -1,0 +1,278 @@
+# Mibah-
+A little surprise for my pretty little bbg♡
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Now Streaming: Our Friendship</title>
+<style>
+/* NETFLIX-STYLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: black;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* HERO */
+.hero {
+  padding: 120px 20px;
+  background: linear-gradient(to bottom, #000000, #111111);
+}
+
+h1 {
+  font-size: 55px;
+  color: red;
+  font-family: 'Roboto', sans-serif;
+}
+
+.subtitle {
+  font-size: 20px;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+/* PLAY BUTTON */
+.play-btn, #heartBtn {
+  margin-top: 40px;
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: red;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.play-btn:hover, #heartBtn:hover {
+  box-shadow: 0 0 20px red;
+  transform: scale(1.05);
+}
+
+/* PHOTO BOX */
+.photo-box {
+  width: 300px;
+  height: 300px;
+  margin: 40px auto;
+  border: 4px solid red;
+  box-shadow: 0 0 25px red;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* PAPER */
+#paper {
+  display: none;
+  margin: 60px auto;
+  padding: 30px;
+  max-width: 800px;
+  background: white;
+  color: black;
+  border-radius: 12px;
+  text-align: left;
+  line-height: 1.7;
+  font-size: 18px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  position: relative;
+  box-shadow: 0 0 20px #555;
+  backdrop-filter: blur(10px);
+}
+
+/* FLOATING STARS */
+.star {
+  position: absolute;
+  font-size: 14px;
+  color: #aaa;
+  text-shadow: 0 0 8px #aaa, 0 0 12px #fff;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity:1; }
+  100% { transform: translateY(-800px) scale(1.5); opacity:0; }
+}
+
+/* FADE-IN ANIMATION */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* LOADING SCREEN */
+#loading {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: red;
+  font-size: 50px;
+  z-index: 9999;
+}
+
+/* TO BE CONTINUED SCREEN */
+#tbcScreen {
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: black;
+  color: white;
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  font-family: 'Roboto', sans-serif;
+}
+</style>
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading">NETFLIX</div>
+
+<!-- MAIN CONTENT -->
+<div id="main" class="fade-in">
+  <div class="hero">
+    <h1>🎬 Now Streaming: Our Friendship</h1>
+    <h2>THE ONE WHERE WE NEVER LEFT EACH OTHER</h2>
+    <p class="subtitle">
+      Starring: You & My Favorite Human<br>
+      Genre: Chaos, Therapy, Delusion<br>
+      Release Date: 1 Year Ago Today
+    </p>
+
+    <div class="photo-box">
+      <img src="ourphoto.jpg" alt="Our Photo">
+    </div>
+
+    <button class="play-btn" onclick="showPaper()">▶ Season 1</button>
+  </div>
+
+  <!-- PAPER MESSAGE -->
+  <div id="paper">
+Ek saal ho gaya… and honestly mujhe abhi bhi yaad hai jab hum pehli bar mile thy itni Baat ni kri thi lkn jab chai pine gai thy nandni ki shadi ma tb Jo humne baatein kri thi mujhe nahi pata tha ke ek random si conversation itni important ban jayegi. Tu sirf meri friend nahi hai, tu Meri bhen hai Jo sagi se b zyda haii tu meri comfort place hai. Mtlb sb Kuch tu hi bhen😭🎀  
+Jab sab kuch confusing hota hai na, tab bhi tere saath baat karke lagta hai sab manageable hai.   
+Kabhi kabhi sochti hoon ke agar tu meri life mein nahi aati toh main kitni boring version hoti apni.   
+Tu ne mujhe hasaaya, suna, samjha, aur tolerate bhi kiya jab main overdramatic thi 💀💗.   
+Ek saal mein itni memories ban gayi hain ke lagta hai hum bachpan se saath hain.   
+Thank you for choosing me daily. Main hamesha tere side pe rahungi, chahe tu kitni bhi gandu ho jaye. Khair tu hai😭🙏🏻But bhen ik bat bolun? Hum dono normal nahi hain or mujhe ye baat pasand hai 😭💅.   
+Ek saal pehle mujhe idea bhi nahi tha ke ek din tu meri har story, har rant, har rr ka main character ban jayegi😭  
+Humne kitni fazul ki chizon Mai chutyo ki tarh rote thy bina mtlb ki baatein krna kitni bekaar baaton pe hasa, aur kitni baar “I’m done” bola but phir 5 minute baad hi back to normal 💀.   
+Tu meri unpaid therapist bhi hai aur meri biggest hype woman bhi.   
+Agar friendship ek series hoti, toh humara genre hota: comedy, drama, thoda sa trauma, aur unlimited loyalty.   
+Tu sirf friend nahi, tu meri daily dose hai fr.   
+Kabhi kabhi main future imagine karti hoon… aur honestly har version mein tu hoti hai.   
+Chahe hum alag cities mein ho, alag phases mein ho, ya alag problems face kar rahe ho, mujhe pata hai hum somehow wapas ek dusre tak aa jayenge.   
+Kyuki ye sirf timepass wali friendship nahi hai. Ye woh type hai jahan bina baat kiye bhi connection feel hota hai.   
+Main dua karti hoon ke hum grow karein, glow karein, aur life mein jitna bhi chaos aaye, hum ek dusre ke liye safe space bane rahein.   
+Ek saal ho gaya, but mujhe lagta hai ye bas trailer tha. Picture abhi baaki hai twin 💗✨  
+Out of everyone in this lifetime, I’d still choose you.
+  </div>
+
+  <!-- HEART BUTTON -->
+  <button id="heartBtn" class="play-btn" style="display:none;" onclick="dramaticEnd()">my heart 🥹🤍</button>
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgmusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- TO BE CONTINUED SCREEN -->
+<div id="tbcScreen">To Be Continued…</div>
+
+<script>
+// LOADING SCREEN
+window.onload = function(){
+  setTimeout(function(){
+    document.getElementById("loading").style.display = "none";
+    document.getElementById("main").classList.add("fade-in");
+  }, 1500);
+
+  createStars();
+}
+
+// SHOW PAPER AND PLAY MUSIC
+function showPaper() {
+  const paper = document.getElementById('paper');
+  paper.style.display = 'block';
+  paper.style.opacity = 0;
+  let op = 0;
+  const fade = setInterval(()=>{
+    if(op >= 1) clearInterval(fade);
+    paper.style.opacity = op;
+    op += 0.02;
+  }, 20);
+
+  // PLAY MUSIC
+  document.getElementById('bgmusic').play();
+
+  // SHOW HEART BUTTON AFTER 2 SEC DELAY
+  setTimeout(()=>{
+    document.getElementById('heartBtn').style.display = 'inline-block';
+  }, 2000);
+}
+
+// DRAMATIC END
+function dramaticEnd(){
+  // STOP MUSIC
+  const music = document.getElementById('bgmusic');
+  music.pause();
+  music.currentTime = 0;
+
+  // HIDE PAPER & BUTTON
+  document.getElementById('paper').style.display = 'none';
+  document.getElementById('heartBtn').style.display = 'none';
+
+  // FADE OUT STARS
+  document.querySelectorAll('.star').forEach(s=>{
+    s.style.transition = 'opacity 2s';
+    s.style.opacity = 0;
+  });
+
+  // SHOW TO BE CONTINUED SCREEN
+  setTimeout(()=>{
+    document.getElementById('tbcScreen').style.display = 'flex';
+  }, 2000);
+}
+
+// FLOATING STARS
+function createStars(){
+  for(let i=0; i<40; i++){
+    const star = document.createElement('div');
+    star.className = 'star';
+    star.innerHTML = '⋆';
+    star.style.left = Math.random()*100 + 'vw';
+    star.style.animationDuration = 3 + Math.random()*4 + 's';
+    star.style.fontSize = 12 + Math.random()*18 + 'px';
+    document.body.appendChild(star);
+  }
+  setInterval(()=>{
+    document.querySelectorAll('.star').forEach(s=>{
+      s.style.left = Math.random()*100 + 'vw';
+    });
+  }, 2500);
+}
+</script>
+</body>
+</html>
